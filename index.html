@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Fashion African Style | African Fashion Marketplace</title>
+  <meta name="description" content="Discover, buy and sell African fashion. Connect with tailors, designers and artisans across Kenya and Africa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-left">
+      <div class="logo-circle">W</div>
+      <span class="brand-name">Weekly Fashion African Style</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#hero">Home</a>
+      <a href="#category">Categories</a>
+      <a href="#trending-products">Shop</a>
+      <a href="#artisans">Artisans</a>
+      <a href="#stores">Stores</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="btn primary-btn pulse-btn" id="buy-now" type="button">BUY NOW</button>
+      <button class="icon-btn" id="login-btn" type="button" aria-label="Login or sign up">
+        <span class="material-icons">person</span>
+      </button>
+      <button class="icon-btn" id="cart-btn" type="button" aria-label="Open cart">
+        <span class="material-icons">shopping_cart</span>
+        <span class="cart-badge" id="cart-count">0</span>
+      </button>
+      <select id="lang-select" class="lang-select" aria-label="Language selector">
+        <option value="en">🌍 EN</option>
+        <option value="sw">🇰🇪 SW</option>
+        <option value="fr">🇫🇷 FR</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- ═══════════════════ SEARCH BAR ═══════════════════ -->
+  <div class="search-bar">
+    <span class="material-icons search-icon">search</span>
+    <input type="text" id="search-input" placeholder="Search clothes, designers, stores, artisans…" />
+    <button class="btn primary-btn" id="search-btn" type="button">Search</button>
+  </div>
+
+  <!-- ═══════════════════ SECTION 1 – HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">🇰🇪 Kenyan & African Fashion Marketplace</span>
+      <h1 class="hero-title">DISCOVER AFRICAN FASHION.<br>EXPRESS YOUR STYLE.</h1>
+      <p class="hero-sub">Explore unique African fashion, shop from creative designers, discover talented artisans and find your everyday style in one place.</p>
+      <div class="hero-actions">
+        <a href="#trending-products" class="btn primary-btn">SHOP COLLECTION</a>
+        <button class="btn outline-btn" id="become-seller-btn" type="button">BECOME A SELLER</button>
+      </div>
+      <div class="hero-badges">
+        <span>✅ Free Returns</span>
+        <span>🚚 Delivery Nationwide</span>
+        <span>🔒 Secure Checkout</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ DELIVERY BANNER ═══════════════════ -->
+  <div class="delivery-banner">
+    <span class="material-icons">local_shipping</span>
+    <span>Free delivery on orders over <strong>Ksh 10,000</strong> &nbsp;|&nbsp; Express delivery available &nbsp;|&nbsp; M-Pesa accepted</span>
+    <button class="btn secondary-btn" id="delivery-info-btn" type="button">View Delivery Options</button>
+  </div>
+
+  <!-- ═══════════════════ SECTION 2 – CATEGORIES ═══════════════════ -->
+  <section class="section alt-bg" id="category">
+    <div class="section-header">
+      <h2>Shop by Category</h2>
+      <p>Discover your style across all African fashion categories</p>
+    </div>
+    <div class="category-grid">
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1519415901693-3bc6eddd3a94?auto=format&fit=crop&w=300&q=80" alt="African Dresses" />
+        <span>African Dresses</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1528366012686-2c5b016309f1?auto=format&fit=crop&w=300&q=80" alt="Tops and Shirts" />
+        <span>Tops & Shirts</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1517806722864-9fa29713f316?auto=format&fit=crop&w=300&q=80" alt="Trousers and Skirts" />
+        <span>Trousers & Skirts</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=300&q=80" alt="Shoes and Sandals" />
+        <span>Shoes & Sandals</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1523229297720-2dd9467b8d03?auto=format&fit=crop&w=300&q=80" alt="Bags" />
+        <span>Bags & Accessories</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1519002580650-2fcf4b97b3d8?auto=format&fit=crop&w=300&q=80" alt="Jewellery" />
+        <span>Jewellery</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1591305324539-c91c2d6a175b?auto=format&fit=crop&w=300&q=80" alt="Men's Fashion" />
+        <span>Men's Fashion</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1520589155200-0d32d5ce31e1?auto=format&fit=crop&w=300&q=80" alt="Women's Fashion" />
+        <span>Women's Fashion</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1555604057-5b32fcf37590?auto=format&fit=crop&w=300&q=80" alt="Traditional Wear" />
+        <span>Traditional Wear</span>
+      </a>
+      <a class="category-card" href="#trending-products">
+        <img src="https://images.unsplash.com/photo-1527169413459-2260e0b4d5c5?auto=format&fit=crop&w=300&q=80" alt="Streetwear" />
+        <span>African Streetwear</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 3 – TRENDING PRODUCTS ═══════════════════ -->
+  <section class="section" id="trending-products">
+    <div class="section-header">
+      <h2>Trending Products</h2>
+      <p>Hand-picked from Kenya's best designers and artisans</p>
+    </div>
+    <div class="product-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="dress">Dresses</button>
+      <button class="filter-btn" data-filter="shirt">Shirts</button>
+      <button class="filter-btn" data-filter="shoes">Shoes</button>
+      <button class="filter-btn" data-filter="accessory">Accessories</button>
+    </div>
+    <div class="product-grid" id="trending-grid">
+      <!-- Injected by main.js -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 4 – ARTISANS & TAILORS ═══════════════════ -->
+  <section class="section alt-bg" id="artisans">
+    <div class="section-header">
+      <h2>Artisans & Tailors</h2>
+      <p>Connect directly with skilled African tailors for custom-made outfits</p>
+    </div>
+    <div class="artisan-grid">
+      <div class="artisan-card">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=300&q=80" alt="Grace Wanjiru" />
+        <div class="artisan-info">
+          <h3>Grace Wanjiru</h3>
+          <p class="artisan-location"><span class="material-icons">location_on</span> Nairobi, Kenya</p>
+          <p>Custom Ankara prints, bridal wear & everyday outfits</p>
+          <div class="artisan-rating">★★★★★ <small>(48 reviews)</small></div>
+          <div class="artisan-actions">
+            <button class="btn primary-btn" type="button" onclick="openTailorChat('Grace Wanjiru')">Chat with Tailor</button>
+            <button class="btn secondary-btn" type="button">View Profile</button>
+          </div>
+        </div>
+      </div>
+      <div class="artisan-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="James Ochieng" />
+        <div class="artisan-info">
+          <h3>James Ochieng</h3>
+          <p class="artisan-location"><span class="material-icons">location_on</span> Mombasa, Kenya</p>
+          <p>Tailored suits, men's African print shirts & traditional wear</p>
+          <div class="artisan-rating">★★★★☆ <small>(35 reviews)</small></div>
+          <div class="artisan-actions">
+            <button class="btn primary-btn" type="button" onclick="openTailorChat('James Ochieng')">Chat with Tailor</button>
+            <button class="btn secondary-btn" type="button">View Profile</button>
+          </div>
+        </div>
+      </div>
+      <div class="artisan-card">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=300&q=80" alt="Amina Hassan" />
+        <div class="artisan-info">
+          <h3>Amina Hassan</h3>
+          <p class="artisan-location"><span class="material-icons">location_on</span> Kisumu, Kenya</p>
+          <p>Linen dresses, beadwork accessories & jewellery</p>
+          <div class="artisan-rating">★★★★★ <small>(62 reviews)</small></div>
+          <div class="artisan-actions">
+            <button class="btn primary-btn" type="button" onclick="openTailorChat('Amina Hassan')">Chat with Tailor</button>
+            <button class="btn secondary-btn" type="button">View Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 5 – FEATURED STORES ═══════════════════ -->
+  <section class="section" id="stores">
+    <div class="section-header">
+      <h2>Featured Stores</h2>
+      <p>Browse independent African fashion stores and brands</p>
+    </div>
+    <div class="store-grid">
+      <div class="store-card">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=400&q=80" alt="Azania Boutique" class="store-banner" />
+        <div class="store-info">
+          <h3>Azania Boutique</h3>
+          <p>Owner: Aisha Mohamed &nbsp;|&nbsp; Nairobi</p>
+          <p class="store-cats">Dresses · Accessories · Jewellery</p>
+          <div class="store-rating">★★★★★ 120+ products</div>
+          <button class="btn primary-btn" type="button">Visit Store</button>
+        </div>
+      </div>
+      <div class="store-card">
+        <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=400&q=80" alt="Jua Kali Fashion" class="store-banner" />
+        <div class="store-info">
+          <h3>Jua Kali Fashion</h3>
+          <p>Owner: Peter Kamau &nbsp;|&nbsp; Kisumu</p>
+          <p class="store-cats">Men's Fashion · Streetwear</p>
+          <div class="store-rating">★★★★☆ 85+ products</div>
+          <button class="btn primary-btn" type="button">Visit Store</button>
+        </div>
+      </div>
+      <div class="store-card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=80" alt="Msichana Wear" class="store-banner" />
+        <div class="store-info">
+          <h3>Msichana Wear</h3>
+          <p>Owner: Fatuma Oduya &nbsp;|&nbsp; Mombasa</p>
+          <p class="store-cats">Women's Fashion · Shoes · Bags</p>
+          <div class="store-rating">★★★★★ 200+ products</div>
+          <button class="btn primary-btn" type="button">Visit Store</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="seller-cta">
+      <div class="seller-cta-text">
+        <h3>ARE YOU A FASHION SELLER?</h3>
+        <p>Bring your creativity to the marketplace. Create your store, showcase your products and connect with customers who love African fashion.</p>
+        <ul>
+          <li>✅ Free store setup</li>
+          <li>✅ Reach customers across Kenya & Africa</li>
+          <li>✅ M-Pesa & card payment collection</li>
+          <li>✅ Seller dashboard & analytics</li>
+        </ul>
+      </div>
+      <button class="btn primary-btn big-btn" id="become-seller-cta" type="button">BECOME A SELLER – FREE</button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 6 – COMMUNITY & INSPIRATION ═══════════════════ -->
+  <section class="section alt-bg" id="community">
+    <div class="section-header">
+      <h2>Community & Inspiration</h2>
+      <p>Style tips, featured collections and customer stories</p>
+    </div>
+    <div class="community-grid">
+      <div class="inspiration-card">
+        <img src="https://images.unsplash.com/photo-1506963381908-6e83b185e30e?auto=format&fit=crop&w=500&q=80" alt="Sunset Ankara Collection" />
+        <div class="insp-text">
+          <h4>Sunset Ankara</h4>
+          <p>Vibrant prints for the modern African explorer. Shop the full collection.</p>
+          <a href="#trending-products" class="btn secondary-btn">Explore</a>
+        </div>
+      </div>
+      <div class="reviews-card">
+        <h3>What Customers Say</h3>
+        <div class="review-item">
+          <div class="review-stars">★★★★★</div>
+          <p>"Fast delivery to Nairobi. Beautiful Ankara dress – exactly as pictured!"</p>
+          <small>— Maya K., Nairobi</small>
+        </div>
+        <div class="review-item">
+          <div class="review-stars">★★★★★</div>
+          <p>"Grace made me the most beautiful custom gown. 10/10 experience!"</p>
+          <small>— Daniel O., Mombasa</small>
+        </div>
+        <div class="review-item">
+          <div class="review-stars">★★★★☆</div>
+          <p>"Great quality shoes, well-crafted and comfortable. Will order again."</p>
+          <small>— Priya M., Kisumu</small>
+        </div>
+      </div>
+      <div class="newsletter-card">
+        <span class="material-icons big-icon">mail</span>
+        <h3>Get 10% Off Your First Order</h3>
+        <p>Join thousands of African fashion lovers. Get exclusive deals and style inspiration every week.</p>
+        <form id="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn primary-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="closing-message">AFRICAN FASHION. GLOBAL STYLE. ONE MARKETPLACE.</p>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-circle">W</div>
+        <span>Weekly Fashion African Style</span>
+      </div>
+      <p>Connecting African designers, artisans, and shoppers across Kenya and the continent.</p>
+    </div>
+    <div class="footer-columns">
+      <div>
+        <h4>Shopping</h4>
+        <ul>
+          <li><a href="#category">African Dresses</a></li>
+          <li><a href="#category">Men's Fashion</a></li>
+          <li><a href="#category">Shoes & Sandals</a></li>
+          <li><a href="#category">Jewellery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Marketplace</h4>
+        <ul>
+          <li><a href="#stores">Browse Stores</a></li>
+          <li><a href="#artisans">Find Artisans</a></li>
+          <li><a href="#" id="footer-seller-link">Become a Seller</a></li>
+          <li><a href="#">Register as Tailor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">Returns & Exchanges</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p><span class="material-icons tiny">phone</span> <a href="tel:0792947647">0792947647</a></p>
+        <p><span class="material-icons tiny">phone</span> <a href="tel:0714602536">0714602536</a></p>
+        <p><span class="material-icons tiny">location_on</span> Near Kangundo Roads, Saika, Nairobi</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📸 Instagram</a>
+          <a href="#" aria-label="Facebook">📘 Facebook</a>
+          <a href="#" aria-label="Twitter">🐦 Twitter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Weekly Fashion African Style. All rights reserved.</p>
+      <p>🌍 Made with pride in Kenya</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ MODALS ═══════════════════ -->
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Login or Register">
+    <div class="modal-content auth-content">
+      <button class="close-btn" type="button" onclick="closeAuthModal()" aria-label="Close">✕</button>
+      <div class="auth-logo">W</div>
+      <h3>Welcome to Weekly Fashion</h3>
+      <div class="role-switch">
+        <button class="btn secondary-btn role-btn active" id="customer-tab" type="button" onclick="switchAuthRole('customer')">🛒 Customer</button>
+        <button class="btn secondary-btn role-btn" id="seller-tab" type="button" onclick="switchAuthRole('seller')">🏪 Seller</button>
+      </div>
+      <form id="auth-form" autocomplete="on">
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email Address" required autocomplete="email" />
+        <input type="password" name="password" placeholder="Password" required autocomplete="new-password" />
+        <input type="tel" name="phone" placeholder="Phone Number (e.g. 0712345678)" required />
+        <input type="hidden" name="role" id="auth-role" value="customer" />
+        <button type="submit" class="btn primary-btn full-btn">Create Account / Log In</button>
+      </form>
+      <p class="auth-note">By joining you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-content product-modal-content">
+      <button class="close-btn" type="button" onclick="closeProductDetails()" aria-label="Close">✕</button>
+      <div class="product-modal-layout">
+        <img id="modal-img" src="" alt="Product" />
+        <div class="product-modal-copy">
+          <span class="eyebrow">Product details</span>
+          <h3 id="modal-name"></h3>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-description"></p>
+          <p><strong>Fabric & Care:</strong> <span id="modal-fabric"></span></p>
+          <div class="size-selector">
+            <strong>Size:</strong>
+            <span class="size-opt">S</span><span class="size-opt">M</span><span class="size-opt">L</span><span class="size-opt">XL</span>
+          </div>
+          <div class="modal-actions">
+            <button class="btn primary-btn" type="button" onclick="addToCart()">Add to Cart</button>
+            <button class="btn secondary-btn" type="button" onclick="openSizeGuide()">Size Guide</button>
+          </div>
+          <div id="modal-reviews" class="reviews-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="size-guide" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content size-guide-content">
+      <button class="close-btn" type="button" onclick="closeSizeGuide()">✕</button>
+      <h3>Size Guide</h3>
+      <table class="size-table">
+        <thead><tr><th>Size</th><th>Chest (cm)</th><th>Waist (cm)</th><th>Hips (cm)</th></tr></thead>
+        <tbody>
+          <tr><td>XS</td><td>82–86</td><td>62–66</td><td>88–92</td></tr>
+          <tr><td>S</td><td>88–92</td><td>68–72</td><td>94–98</td></tr>
+          <tr><td>M</td><td>94–98</td><td>74–78</td><td>100–104</td></tr>
+          <tr><td>L</td><td>100–104</td><td>80–84</td><td>106–110</td></tr>
+          <tr><td>XL</td><td>106–110</td><td>86–90</td><td>112–116</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <h3><span class="material-icons">shopping_cart</span> Your Cart</h3>
+      <button class="close-btn" type="button" onclick="toggleCart(false)" aria-label="Close cart">✕</button>
+    </div>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="shipping-meter">
+        <p>Free shipping goal: <strong id="shipping-label">Ksh 0 / 10,000</strong></p>
+        <div class="meter-track"><span id="shipping-progress"></span></div>
+      </div>
+      <p class="cart-subtotal-row">Subtotal: <strong id="cart-subtotal">Ksh 0</strong></p>
+      <div class="trust-row">🔒 Secure · M-Pesa · Visa · Mastercard</div>
+      <button class="btn primary-btn full-btn" id="checkout-btn" type="button">Proceed to Checkout</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart(false)"></div>
+
+  <!-- Delivery Options Modal -->
+  <div id="delivery-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close-btn" type="button" onclick="closeDeliveryModal()">✕</button>
+      <h3>🚚 Delivery Options</h3>
+      <div class="delivery-options">
+        <div class="delivery-option">
+          <span class="material-icons">local_shipping</span>
+          <div>
+            <h4>Standard Delivery</h4>
+            <p>Free on orders over Ksh 10,000. 3–5 business days. Ksh 350 for smaller orders.</p>
+          </div>
+        </div>
+        <div class="delivery-option">
+          <span class="material-icons">bolt</span>
+          <div>
+            <h4>Express Delivery</h4>
+            <p>Ksh 500. Same-day delivery in Nairobi. 1–2 days outside Nairobi.</p>
+          </div>
+        </div>
+        <div class="delivery-option">
+          <span class="material-icons">store</span>
+          <div>
+            <h4>Store Pickup</h4>
+            <p>Free. Collect from Near Kangundo Roads, Saika, Nairobi. Ready in 2 hrs.</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn primary-btn" type="button" onclick="closeDeliveryModal()">Got It</button>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content checkout-content">
+      <button class="close-btn" type="button" onclick="closeCheckout()">✕</button>
+      <h3>Checkout</h3>
+      <form id="checkout-form" autocomplete="on">
+        <label>Full Name <input type="text" name="name" placeholder="e.g. Mary Wanjiku" required /></label>
+        <label>Email <input type="email" name="email" placeholder="your@email.com" required /></label>
+        <label>Phone <input type="tel" name="phone" placeholder="0712 345 678" required /></label>
+        <label>Delivery Address <textarea name="address" rows="2" placeholder="Street, Estate, Town" required></textarea></label>
+        <label>Delivery Method
+          <select id="delivery-select" name="delivery" required onchange="updateDeliveryFee(this.value)">
+            <option value="standard">Standard – Free (over Ksh 10,000) / Ksh 350</option>
+            <option value="express">Express – Ksh 500</option>
+            <option value="pickup">Store Pickup – Free</option>
+          </select>
+        </label>
+        <div id="delivery-fee-display" class="delivery-fee-row">Delivery fee: <strong id="delivery-fee">Ksh 350</strong></div>
+        <label>Payment Method
+          <select name="payment" required>
+            <option value="mpesa">M-Pesa</option>
+            <option value="card">Visa / Mastercard</option>
+            <option value="googlepay">Google Pay</option>
+          </select>
+        </label>
+        <div class="order-total-row">Order Total: <strong id="order-total">—</strong></div>
+        <button type="submit" class="btn primary-btn full-btn">🛒 Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Email Popup -->
+  <div id="email-popup" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content email-popup-content">
+      <button class="close-btn" type="button" onclick="closeEmailPopup()">✕</button>
+      <span class="popup-emoji">🎁</span>
+      <h3>Get 10% Off Your First Order</h3>
+      <p>Join thousands of African fashion lovers. Get exclusive promotions and weekly style inspiration.</p>
+      <form id="email-form">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit" class="btn primary-btn full-btn">Send My 10% Discount</button>
+      </form>
+      <small>No spam. Unsubscribe anytime.</small>
+    </div>
+  </div>
+
+  <!-- Tailor Chat Modal -->
+  <div id="tailor-chat-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content chat-modal">
+      <button class="close-btn" type="button" onclick="closeTailorChat()">✕</button>
+      <h3>✂️ Chat with Tailor</h3>
+      <p class="chat-name" id="chat-tailor-name">Tailor</p>
+      <div class="chat-window" id="chat-window" aria-live="polite"></div>
+      <div class="chat-row">
+        <input type="text" id="chat-input" placeholder="Type your message…" />
+        <button class="btn primary-btn" type="button" onclick="sendChatMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Chat Bot -->
+  <button class="ai-fab" id="ai-chat-btn" title="Chat with AI Shopping Assistant" type="button">🤖</button>
+  <div id="ai-chat-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content chat-modal ai-chat">
+      <button class="close-btn" type="button" onclick="closeAIChat()">✕</button>
+      <h3>🤖 AI Shopping Assistant</h3>
+      <div class="chat-window" id="ai-chat-window" aria-live="polite">
+        <div class="chat-message bot">Hi! I'm your AI fashion assistant. Ask me about products, styles, delivery, or stores! 👗</div>
+      </div>
+      <div class="chat-row">
+        <input type="text" id="ai-chat-input" placeholder="Ask anything…" />
+        <button class="btn primary-btn" type="button" onclick="sendAIMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
